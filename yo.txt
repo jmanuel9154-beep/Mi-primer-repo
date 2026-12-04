@@ -1,2 +1,3 @@
 Juan Manuel - Aprendiz ADSO
 Mi meta es volverme un programador senior 
+Mi rol es programador Backend
